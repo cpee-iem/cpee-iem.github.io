@@ -11,8 +11,8 @@ show_call_box: false
 # Join us!
 
 We are thrilled to invite you to 28th conference on Computational Problems
-in Electrical Engineering. This year, the event will take place in ,
-Poland. The conference will be held on 10-13 September 2027.
+in Electrical Engineering. This year, the event will take place in Słok near Bełchatów,
+Poland. The conference will be held on 8-11 September 2027.
 
 # Important dates
 
